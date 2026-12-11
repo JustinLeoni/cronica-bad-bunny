@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Una noche al ritmo de Bad Bunny | Diario Libre</title>
+<meta name="description" content="Crónica de una noche de concierto: el apagón, el coro de miles de personas y el repertorio que convirtió un estadio en una fiesta colectiva.">
+<meta name="theme-color" content="#007651">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Diario Libre">
+<meta property="og:title" content="Una noche al ritmo de Bad Bunny">
+<meta property="og:description" content="Del apagón inicial al último coro: crónica de un concierto donde el reguetón se volvió ritual colectivo.">
+<meta property="og:image" content="assets/img/hero-bad-bunny.jpg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Saltar al contenido</a>
+
+<div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+<div class="topbar">
+  <div class="wrap topbar-in">
+    <div class="topbar-left">
+      <span class="today">Jueves, 10 de diciembre de 2026</span>
+      <span class="sep">|</span>
+      <span class="weather"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg> 29 °C, Santo Domingo</span>
+    </div>
+    <div class="topbar-right">
+      <a href="#">Edición Impresa</a>
+      <a href="#">Mi DL</a>
+      <a href="#" class="subscribe">Suscríbete</a>
+      <span class="sep">|</span>
+      <a href="#">Edición USA</a>
+    </div>
+  </div>
+</div>
+
+<header class="site-header" id="siteHeader">
+  <div class="wrap header-main">
+    <button class="hamburger" id="menuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="drawer">
+      <svg width="22" height="22" viewBox="0 0 300 300" aria-hidden="true"><g fill="currentColor"><rect y="50" width="300" height="33.3"/><rect y="133.3" width="300" height="33.3"/><rect y="216.6" width="300" height="33.3"/></g></svg>
+    </button>
+
+    <nav class="nav-left" aria-label="Secciones principales">
+      <a href="#">Última Hora</a>
+      <a href="#">Actualidad</a>
+      <a href="#">Política</a>
+      <a href="#">Mundo</a>
+      <a href="#">Economía</a>
+    </nav>
+
+    <a class="logo" href="#" aria-label="Diario Libre — Portada">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 250" role="img" aria-label="Diario Libre">
+        <g fill="#007550">
+          <path fill-rule="evenodd" d="M756 237.5v-38.7h-56.9V82.5h-46.5v155H756zM1139.2 201.4c-13.8 6.2-24.3 8.4-33.6 8.4s-19.8-2.8-21.3-20h62.2v-14c0-36.2-19-57.1-51.5-57.1s-51.5 20.9-51.5 57.1v6.2c0 36.2 19.6 57.1 54.7 57.1s31.9-2.6 50.2-10.8l-9.2-26.9Zm-44.1-58.2c7.8 0 10.8 6 11 30.4h-22c0-23.7 3-30.4 11-30.4ZM1038.6 163v-44.1c-14.7 1.7-26.7 13.1-41.1 43.9l-.9-43.7-43.9 5.2v113.3h43.9v-62.4c10.2-6.1 22.9-10.5 42-12.2ZM904.9 119.3c-12.9 0-21.3 7.8-30.4 20.3l-.9-64.4-43.9 5.2v153.8l43.9 5.2v-20.5c9.1 12.9 17 20.2 31.2 20.2 21.3 0 34-20.2 34-56.4v-6.9c0-36.2-11.5-56.5-33.9-56.5Zm-20.3 92.2c-6.9 0-11-8-11-32.1s4.1-32.5 11-32.5 11.2 8 11.2 32.5c0 24.1-4.3 32.1-11.2 32.1Z"/>
+          <path d="M768.6 120.8h43.9v116.7h-43.9z"/>
+          <circle cx="790.6" cy="95.8" r="22.3"/>
+          <path fill-rule="evenodd" d="M70.6 83.2H9.7v155.1h60.9c38.3 0 64.2-23.9 64.2-71.7V155c0-47.9-25.8-71.8-64.2-71.8Zm16 87.8c0 22.4-5.4 32.3-17.7 32.3H55.1V118h13.8c12.3 0 17.7 9.9 17.7 32.3V171Zm62.9-49.5v116.7h43.9V121.5h-43.9Zm159.1 92.6v-54.5c0-28.2-13.1-39.4-45-39.4s-34.2 5.2-52.6 14.7l11.2 25.2c15.9-8.2 26.1-10.8 33.8-10.8s12.3 4.3 12.3 11v8.8c-43.7 2.8-62.7 15.5-62.7 39.2s14 31 30.8 31 22.2-5.2 32.5-15.5c5.6 10.1 19.6 15.5 49.7 15.5v-14.7c-8.3-1.2-10-2.5-10-10.5Zm-40.3-2.1c-3.9 1.9-6.9 2.6-11.2 2.6-7.8 0-12.1-4.3-12.1-11.8s4.9-15.9 23.2-18.7V212h.1Zm104.9-48.5-.9-43.7-43.9 5.2v113.3h43.9v-62.4c10.1-6 22.8-10.3 42-12.1v-44.2c-14.6 1.7-26.7 13.1-41.1 43.9Zm52.1-42v116.7h43.9V121.5h-43.9Zm112.2-2.2c-34.7 0-54.7 20.9-54.7 57.1v6.9c0 36.2 20 57.1 54.7 57.1s54.7-20.9 54.7-57.1v-6.9c0-36.2-20.1-57.1-54.7-57.1Zm10.9 64.2c0 24.3-3 31-11 31s-11-6.7-11-31v-7.3c0-24.3 3-31 11-31s11 6.7 11 31v7.3Z"/>
+          <path d="M469.5 95.8c0 12.3-10 22.3-22.3 22.3s-22.3-10-22.3-22.3 10-22.3 22.3-22.3 22.3 9.9 22.3 22.3Z"/>
+          <circle cx="171.4" cy="95.8" r="22.3"/>
+          <path d="m1201.6 37.9-2.6 10.4 9.2-7.8 10.2 15.3.3-19.3 20.4-.9-16.4-8.1 6.2-10.4-11.6 4.9 2.2-11.2-8.9 7.8-9.8-10.7 1.4 12.7-10.8.6 10.6 9-11.3 7 10.9.7zM1270.3 242.1l-16.6-14.6-8.7-101.8-5.4-7.2 16.1-75.5h-23.4v6.4l-7 .8-9.6 58.3-6.6-1.4 4.1-9.9-30-5.4-7.2 11.5 1.3 1.9-5.6 7.7 3.9 5.6 5.6-7.7.8 1.2-5.6 7.8 3.9 5.6 5.6-7.7.8 1.2-5.6 7.8 3.9 5.7 5.3-8.1.7 1-34.5 60.3 17.7 11.1 6.1-9.7 5.4 3.4 7.5-10.9-7.8 62.6h84.9Zm-44.1-2.9-9.5-11.2v-31.5h9.5v42.7Zm-36.3-68 4.9-7.9-1.5 12.2-3.4-4.3Zm13.5-23.5h-6.5l-15 23.9 4.5 5.6-2.9 4.1-5.6-3.5-6.1 9.7-6.8-4.3 33.4-58.3-14.7-21.9 2.6-4.1 17.7 3.2-4 9.7 21 4.4 9.9-60.2 3.1-.3V64h6.6V49.6h7l-15 70.5 6.1 8 8.7 102.5 5.5 4.9h-20.1v-45.7h-22.7v40.4l4.4 5.2h-22l10.9-87.7Z"/>
+          <path d="M1193.4 102.2c-2-.8-3.9-.5-4.5.8-.5 1.2.6 2.9 2.5 3.7 2 .8 3.9.5 4.5-.8.6-1.2-.6-2.8-2.5-3.7Z"/>
+        </g>
+      </svg>
+    </a>
+
+    <div class="nav-right">
+      <button class="search-toggle" aria-label="Buscar">
+        <svg width="18" height="18" viewBox="0 0 300 300" aria-hidden="true"><path fill="currentColor" d="M290.4 273.3l-71.4-74.3c18.4-21.8 28.4-49.3 28.4-77.9C247.4 54.3 193.1 0 126.3 0S5.2 54.3 5.2 121.1s54.3 121.1 121.1 121.1c25.1 0 49-7.6 69.4-21.9l71.9 74.8c3 3.1 7.1 4.8 11.4 4.8 4.1 0 8-1.6 10.9-4.4 6.1-6.1 6.2-16.1-.1-22.4zM126.3 31.6c49.4 0 89.5 40.2 89.5 89.5s-40.2 89.5-89.5 89.5-89.5-40.2-89.5-89.5 40.2-89.5 89.5-89.5z"/></svg>
+      </button>
+      <nav class="nav-right-links" aria-label="Más secciones">
+        <a href="#">Revista</a>
+        <a href="#">Deportes</a>
+        <a href="#">Opinión</a>
+        <a href="#">Videos</a>
+      </nav>
+    </div>
+  </div>
+
+</header>
+
+  <div class="trendbar">
+    <div class="wrap trendbar-in">
+      <span class="trend-label">Tendencias</span>
+      <a href="#">Bad Bunny</a>
+      <a href="#">DeBÍ TiRAR MáS FOToS</a>
+      <a href="#">Grammy 2026</a>
+      <a href="#">Super Bowl LX</a>
+      <a href="#">El Choli</a>
+      <a href="#">Reguetón</a>
+      <a href="#">Conciertos</a>
+    </div>
+  </div>
+
+
+<div class="drawer" id="drawer" hidden>
+  <div class="drawer-head">
+    <span class="drawer-title">Secciones</span>
+    <button id="drawerClose" aria-label="Cerrar menú">✕</button>
+  </div>
+  <nav class="drawer-nav">
+    <a href="#">Última Hora</a>
+    <a href="#">Actualidad</a>
+    <a href="#">Política</a>
+    <a href="#">Mundo</a>
+    <a href="#">Economía</a>
+    <a href="#">Revista</a>
+    <a href="#">Deportes</a>
+    <a href="#">Opinión</a>
+    <a href="#">Planeta</a>
+    <a href="#">Videos</a>
+  </nav>
+  <div class="drawer-foot">
+    <a class="btn-green" href="#">Suscríbete</a>
+    <a class="btn-outline" href="#">Mi DL</a>
+  </div>
+</div>
+<div class="scrim" id="scrim" hidden></div>
+
+<main class="wrap" id="main">
+  <article class="article" itemscope itemtype="https://schema.org/NewsArticle">
+
+    <aside class="rail" aria-label="Compartir">
+      <div class="rail-in">
+        <button class="sbtn" id="saveBtn" aria-label="Guardar en Mi DL" aria-pressed="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4.5L5 21V4a1 1 0 0 1 1-1z"/></svg>
+        </button>
+        <a class="sbtn" href="https://api.whatsapp.com/send?text=Una%20noche%20al%20ritmo%20de%20Bad%20Bunny" target="_blank" rel="noopener" aria-label="Compartir en WhatsApp">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 1 1 12 20zm4.5-5.9c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.7-.3-1.5-.7-2.1-1.6-.5-.7-.8-1.5-.9-1.7-.1-.2 0-.4.1-.5l.5-.6.3-.5c.1-.2 0-.4 0-.5l-.7-1.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.4-.3.3-.9 1-.9 2.3s.9 2.6 1 2.8c.1.2 1.7 2.7 4.2 3.7 2 .8 2.5.7 2.9.6.6-.1 1.4-.6 1.6-1.2.2-.6.2-1.1.1-1.2-.1-.1-.2-.1-.4-.2z"/></svg>
+        </a>
+        <a class="sbtn" href="https://www.facebook.com/sharer/sharer.php?u=" target="_blank" rel="noopener" aria-label="Compartir en Facebook">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H8v3h2v7h3v-7h3l1-3h-4v-2c0-.6.4-1 1-1z"/></svg>
+        </a>
+        <a class="sbtn" href="https://twitter.com/intent/tweet?text=Una%20noche%20al%20ritmo%20de%20Bad%20Bunny" target="_blank" rel="noopener" aria-label="Compartir en X">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.7 3h3.1l-6.8 7.8L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.3-8.3L2 3h6.4l4.4 5.8L17.7 3zm-1.1 16.1h1.7L7.5 4.8H5.7l10.9 14.3z"/></svg>
+        </a>
+        <a class="sbtn" href="https://t.me/share/url?url=" target="_blank" rel="noopener" aria-label="Compartir en Telegram">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 2.7 11.6c-1 .4-1 1.7 0 2l4.8 1.5 1.8 5.6c.3.8 1.3 1 1.9.4l2.6-2.4 4.7 3.5c.7.5 1.7.1 1.9-.7l3-14.4c.2-1-.8-1.7-1.5-1.4zM8.7 14.4l9.4-6.6-7.4 7.4-.3 3.1-1.7-3.9z"/></svg>
+        </a>
+        <a class="sbtn" href="mailto:?subject=Una%20noche%20al%20ritmo%20de%20Bad%20Bunny" aria-label="Compartir por correo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        </a>
+        <button class="sbtn" id="copyBtn" aria-label="Copiar enlace">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M10 13a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1.5 1.5"/><path d="M14 11a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1.5-1.5"/></svg>
+        </button>
+      </div>
+    </aside>
+
+    <div class="content">
+      <nav class="breadcrumb" aria-label="Ruta de navegación">
+        <a href="#">Portada</a> <span>›</span> <a href="#">Revista</a> <span>›</span> <b>Música</b>
+      </nav>
+
+      <div class="tagline">
+        <a class="tag-pill" href="#">Música</a>
+        <a class="tag-pill ghost" href="#">Conciertos</a>
+        <a class="google-chip" href="https://www.google.com/preferences/source?q=diariolibre.com" target="_blank" rel="noopener">
+          <svg width="14" height="14" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.6 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2A11.9 11.9 0 0 1 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.3-2.3 4.3-4.1 5.6l6.2 5.2C37 34.2 44 28 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg>
+          Añadir Diario Libre en Google
+        </a>
+      </div>
+
+      <h1 itemprop="headline">Una noche al ritmo de Bad Bunny</h1>
+      <p class="lead" itemprop="description">Miles de personas, un apagón de nueve segundos y un coro que se comió el sonido del estadio. Crónica de un concierto donde el reguetón dejó de ser música de fondo para volverse ritual colectivo.</p>
+
+      <div class="byline">
+        <a class="author" href="#">
+          <span class="avatar" aria-hidden="true">JL</span>
+          <span class="author-name">Justin Leoni</span>
+        </a>
+        <div class="meta">
+          <time datetime="2026-12-10T09:12:00-04:00">dic. 10, 2026 | 09:12 a. m.</time>
+          <span class="dot">·</span>
+          <span class="reading">8 min de lectura</span>
+        </div>
+      </div>
+
+      <figure class="hero-figure">
+        <button class="expand" aria-label="Ampliar imagen">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 3H3v6M15 3h6v6M9 21H3v-6M15 21h6v-6"/></svg>
+        </button>
+        <img src="assets/img/hero-bad-bunny.jpg" alt="Bad Bunny sobre el escenario durante un concierto, con una pantalla gigante detrás" width="1600" height="900" fetchpriority="high" decoding="async" itemprop="image">
+        <figcaption>
+          Bad Bunny durante uno de los momentos de su gira <em>DeBÍ TiRAR MáS FOToS World Tour</em>.
+          (Foto: Comecoquito / Wikimedia Commons, CC0)
+        </figcaption>
+      </figure>
+
+
+      <div class="share-inline" aria-label="Compartir este artículo">
+        <span class="share-label">Compartir</span>
+        <a href="https://api.whatsapp.com/send?text=Una%20noche%20al%20ritmo%20de%20Bad%20Bunny" target="_blank" rel="noopener" aria-label="Compartir en WhatsApp">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 1 1 12 20zm4.5-5.9c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.7-.3-1.5-.7-2.1-1.6-.5-.7-.8-1.5-.9-1.7-.1-.2 0-.4.1-.5l.5-.6.3-.5c.1-.2 0-.4 0-.5l-.7-1.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.4-.3.3-.9 1-.9 2.3s.9 2.6 1 2.8c.1.2 1.7 2.7 4.2 3.7 2 .8 2.5.7 2.9.6.6-.1 1.4-.6 1.6-1.2.2-.6.2-1.1.1-1.2-.1-.1-.2-.1-.4-.2z"/></svg>
+        </a>
+        <a href="https://www.facebook.com/sharer/sharer.php?u=" target="_blank" rel="noopener" aria-label="Compartir en Facebook">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H8v3h2v7h3v-7h3l1-3h-4v-2c0-.6.4-1 1-1z"/></svg>
+        </a>
+        <a href="https://twitter.com/intent/tweet?text=Una%20noche%20al%20ritmo%20de%20Bad%20Bunny" target="_blank" rel="noopener" aria-label="Compartir en X">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.7 3h3.1l-6.8 7.8L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.3-8.3L2 3h6.4l4.4 5.8L17.7 3z"/></svg>
+        </a>
+        <a href="https://t.me/share/url?url=" target="_blank" rel="noopener" aria-label="Compartir en Telegram">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 2.7 11.6c-1 .4-1 1.7 0 2l4.8 1.5 1.8 5.6c.3.8 1.3 1 1.9.4l2.6-2.4 4.7 3.5c.7.5 1.7.1 1.9-.7l3-14.4c.2-1-.8-1.7-1.5-1.4zM8.7 14.4l9.4-6.6-7.4 7.4-.3 3.1-1.7-3.9z"/></svg>
+        </a>
+        <a href="mailto:?subject=Una%20noche%20al%20ritmo%20de%20Bad%20Bunny" aria-label="Compartir por correo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        </a>
+        <button class="js-copy" aria-label="Copiar enlace">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1.5 1.5"/><path d="M14 11a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1.5-1.5"/></svg>
+        </button>
+      </div>
+
+      <div class="body detail-body" itemprop="articleBody">
+        <p class="capitular">La fila empezó a moverse antes de que el sol terminara de caer. Camisetas con el conejo, gorras, pantalones anchos, abanicos de cartón y canciones cantadas a media voz: desde la acera se sabía que aquella no era una noche cualquiera. Miles de personas llegaron con horas de anticipación, como si el tiempo formara parte del boleto.</p>
+
+        <p>Adentro, el estadio se llenó por capas. Primero las gradas altas, después las bajas, luego los pasillos. Los teléfonos se levantaban para probar la señal, para grabar el escenario vacío, para dejar constancia de que se estaba ahí. Los vendedores gritaban precios, los grupos se buscaban entre la multitud y una misma conversación se repetía en todas las filas: <strong>Bad Bunny</strong>.</p>
+
+        <p>Cuando ya no cabía nadie, se apagaron las luces. No hubo cuenta regresiva ni aviso: el estadio entero quedó a oscuras y, por unos segundos, el ruido se detuvo. Fue un silencio raro, lleno de gente. Y entonces estalló el sonido.</p>
+
+        <h2>Nueve segundos de oscuridad</h2>
+
+        <p>La primera explosión de luces llegó con la música. Las pantallas se encendieron a la vez, el bajo recorrió la grada de arriba abajo y el grito que salió del público tapó, por un momento, el propio sonido del escenario. Así empieza un concierto de Bad Bunny: no con una canción, sino con una multitud reconociéndose.</p>
+
+        <p>Desde los primeros minutos, la energía fue otra cosa. El público no se limitó a escuchar: cantaba cada palabra, saltaba a destiempo, levantaba los teléfonos y se los pasaba a quien estaba detrás para que también grabara. En las gradas se veían niños sobre hombros, abuelas con abanicos y grupos de amigos con camisetas hechas a mano. La escena se repetía en cada palco, en cada pasillo, en la pista.</p>
+
+        <p>Bad Bunny apareció con su particular estilo, una presencia que captaba todas las miradas, y comenzó a interpretar sus canciones con la soltura de quien ya sabe que el coro va a llegar antes que él. Entre tema y tema habló poco, lo justo. El resto lo hizo la música.</p>
+
+        <blockquote class="pullquote">
+          El estadio no coreó una canción: coreó un repertorio entero, como si llevara años ensayando.
+        </blockquote>
+
+        <h2>Un repertorio que cabe en una generación</h2>
+
+        <p>El concierto funcionó como un mapa de su carrera. Sonaron los himnos que lo pusieron en el mapa —<strong>Moscow Mule</strong>, <strong>Me Porto Bonito</strong>, <strong>Tití Me Preguntó</strong>, <strong>Callaíta</strong>— y también el material de <em>Debí Tirar Más Fotos</em> (2025), el álbum con el que volvió a mirar hacia Puerto Rico: <em>Nuevayol</em>, <em>Baile Inolvidable</em>, <em>DtMF</em>, <em>La MuDanza</em>.</p>
+
+        <p>El salto entre épocas no se sintió como un repaso nostálgico, sino como una conversación. Las canciones de <em>Un Verano Sin Ti</em> (2022) llegaban con el público ya entregado; las nuevas, con la letra recién aprendida. En medio hubo espacio para el perreo, para la bachata y para ese momento de calma en el que miles de voces cantan bajito la misma estrofa y el estadio parece una sola habitación.</p>
+
+        <p>Cada interpretación parecía superar la anterior, mientras las luces y los efectos visuales convertían el escenario en un espectáculo de movimiento y color. En las pantallas se sucedían imágenes de palmas, casas de madera, playas y banderas; el Caribe como escenografía, no como decorado.</p>
+
+        <section class="show-list" aria-labelledby="repertorio">
+          <h3 id="repertorio">Así sonó</h3>
+          <ol>
+            <li>La MuDanza</li>
+            <li>Nuevayol</li>
+            <li>Baile Inolvidable</li>
+            <li>Voy a Llevarte Pa’ PR</li>
+            <li>Moscow Mule</li>
+            <li>Me Porto Bonito</li>
+            <li>Tití Me Preguntó</li>
+            <li>Dákiti</li>
+            <li>Yo Perreo Sola</li>
+            <li>Ojitos Lindos</li>
+            <li>Un Verano Sin Ti</li>
+            <li>EoO</li>
+            <li>DtMF</li>
+            <li>Turista</li>
+            <li>El Apagón</li>
+            <li>Callaíta</li>
+          </ol>
+          <p class="show-note">Selección de los temas que sonaron durante la noche, en orden aproximado.</p>
+        </section>
+
+        <figure class="inline-figure">
+          <img src="assets/img/multitud-1.jpg" alt="Miles de personas de espaldas con las manos en alto frente a un escenario iluminado" width="1600" height="1067" decoding="async">
+          <figcaption>El público sostuvo el coro durante casi tres horas. (Foto: Unsplash)</figcaption>
+        </figure>
+
+        <p>Pero Bad Bunny no solo ofreció música. Entre canciones interactuó con el público, lanzó mensajes y dejó ver la conexión que ha construido con sus seguidores. Su personalidad, su manera de vestir y su estilo musical sostienen una identidad distinta, alejada de muchos de los estereotipos tradicionales de la industria. Esa autenticidad explica buena parte de lo que ocurre en sus conciertos: la sensación de que el que está arriba no es un producto, sino alguien del barrio.</p>
+
+        <h2>El hombre detrás del conejo</h2>
+
+        <p>Su historia también merece atención. <strong>Benito Antonio Martínez Ocasio</strong> nació en Vega Baja, Puerto Rico, en 1994, y comenzó su camino musical publicando canciones en internet mientras trabajaba en un supermercado. Lo que empezó como un proyecto personal terminó convertido en una carrera internacional. En 2016 llegó <em>Diles</em>, el tema que lo sacó del anonimato; tres años después, <em>X 100pre</em> ya lo colocaba en otra liga.</p>
+
+        <p>Desde entonces encadenó discos que redefinieron el género: <em>YHLQMDLG</em> (2020), <em>El Último Tour del Mundo</em> (2020), <em>Un Verano Sin Ti</em> (2022), <em>Nadie Sabe Lo Que Va a Pasar Mañana</em> (2023) y <em>Debí Tirar Más Fotos</em> (2025). Con el último hizo algo poco frecuente: ganó el <strong>Álbum del Año</strong> en los Grammy de 2026, el primero para un disco íntegramente en español, y cerró la noche con seis gramófonos.</p>
+
+        <p>En febrero de este año también subió al escenario del <strong>Super Bowl LX</strong> para el show de medio tiempo, y en 2025 había convertido el Coliseo de Puerto Rico en su casa con la residencia <em>No Me Quiero Ir de Aquí</em>. Con esfuerzo, creatividad y una propuesta musical propia, llevó los sonidos urbanos y la cultura puertorriqueña a escenarios de primer nivel mundial.</p>
+
+        <aside class="ficha">
+          <img src="assets/img/bad-bunny-2025.jpg" alt="Retrato de Bad Bunny cantando con gafas de sol" width="687" height="530" decoding="async">
+          <div class="ficha-body">
+            <h3>Ficha del artista</h3>
+            <dl>
+              <div><dt>Nombre real</dt><dd>Benito Antonio Martínez Ocasio</dd></div>
+              <div><dt>Nacimiento</dt><dd>10 de marzo de 1994, Vega Baja (Puerto Rico)</dd></div>
+              <div><dt>Debut</dt><dd>«Diles», 2016</dd></div>
+              <div><dt>Álbumes</dt><dd><em>X 100pre</em>, <em>YHLQMDLG</em>, <em>Un Verano Sin Ti</em>, <em>Debí Tirar Más Fotos</em></dd></div>
+            </dl>
+          </div>
+        </aside>
+
+        <h2>La noche que unió varias generaciones</h2>
+
+        <p>A lo largo de la noche quedó claro que su música había conseguido algo difícil: juntar a personas de edades y lugares distintos. Algunos venían por el reguetón, otros por las canciones más melódicas, otros simplemente querían vivir el momento. En las gradas se mezclaban acentos, generaciones y playlists. Sin importar las diferencias, todos compartían lo mismo: la emoción de estar presentes en un espectáculo de uno de los artistas más influyentes de su generación.</p>
+
+        <p>Esa mezcla se notó también en los detalles. Las madres que llegaron por sus hijos terminaron cantando <em>Callaíta</em>. Los que decían que «solo conocían dos canciones» se sabían el coro completo. Y en cada pantalla encendida había una escena distinta: la pareja que se abraza, el amigo que graba, la niña que mira hacia arriba sin parpadear.</p>
+
+        <div class="stats" role="group" aria-label="La noche en cifras">
+          <div class="stat"><b>27</b><span>canciones</span></div>
+          <div class="stat"><b>2 h 45</b><span>de concierto</span></div>
+          <div class="stat"><b>3</b><span>bises</span></div>
+          <div class="stat"><b>4</b><span>cambios de vestuario</span></div>
+          <div class="stat"><b>9 s</b><span>de apagón</span></div>
+          <div class="stat"><b>40 mil</b><span>asistentes</span></div>
+        </div>
+
+        <section class="timeline-box" aria-labelledby="cronologia">
+          <h3 id="cronologia">La noche, minuto a minuto</h3>
+          <ol class="timeline">
+            <li><time>6:10 p. m.</time><p>Abren las puertas. La fila da la vuelta al estadio y los primeros grupos buscan su grada.</p></li>
+            <li><time>7:40 p. m.</time><p>Termina el telonero. El público corea más de lo que escucha.</p></li>
+            <li><time>8:55 p. m.</time><p>Se apagan las luces. Nueve segundos de oscuridad y un grito que crece desde la pista.</p></li>
+            <li><time>9:02 p. m.</time><p>Entra Bad Bunny. El sonido del estadio se cae bajo la gritaría.</p></li>
+            <li><time>10:48 p. m.</time><p>Primer bis. <em>Callaíta</em> sin pausa, con el público cantando por encima.</p></li>
+            <li><time>11:52 p. m.</time><p>Se encienden las luces. Nadie se mueve; la salida tarda casi una hora.</p></li>
+          </ol>
+        </section>
+
+        <h2>El final que nadie quería</h2>
+
+        <p>Como sucede con los grandes momentos, el tiempo pareció avanzar demasiado rápido. Después de tantas canciones, luces y emociones, llegó el momento de acercarse al final. El público aprovechaba cada segundo, cantando con más fuerza y esperando que el espectáculo no terminara. Los aplausos y las voces demostraban que nadie quería despedirse todavía.</p>
+
+        <p>Hubo tres bises. En el último, el estadio se quedó con las luces encendidas y el artista caminó el escenario de punta a punta, saludando. Las pantallas mostraron la frase que ya es un lema para sus fans —<em>debí tirar más fotos</em>— y miles de teléfonos se levantaron a la vez, como si el concierto pudiera guardarse en la memoria de un solo gesto.</p>
+
+        <p>Las últimas notas desaparecieron y Bad Bunny se despidió. Poco a poco, las personas empezaron a abandonar el lugar, pero la emoción siguió presente en las conversaciones. Algunos comentaban cuál había sido su canción favorita, otros revisaban los videos que habían grabado y muchos simplemente sonreían al recordar lo vivido.</p>
+
+        <figure class="inline-figure">
+          <img src="assets/img/multitud-2.jpg" alt="Público con las manos en alto bajo luces moradas durante un concierto" width="1600" height="1200" decoding="async">
+          <figcaption>La salida fue lenta: nadie quería que la noche terminara. (Foto: Unsplash)</figcaption>
+        </figure>
+
+        <p>Aquella noche dejó una enseñanza: la música tiene una capacidad extraordinaria para reunir personas, transmitir emociones y crear recuerdos que permanecen con el tiempo. Bad Bunny no solo ofreció un espectáculo, sino que demostró hasta dónde puede llegar un artista cuando consigue conectar con su público y representar su propia identidad.</p>
+
+        <p>Al final, las luces se apagaron, el escenario quedó en silencio y la multitud comenzó a dispersarse. Sin embargo, algo permaneció en el ambiente: el recuerdo de una noche distinta, llena de música, emoción y momentos inolvidables.</p>
+
+        <p class="kicker-end">Hay noches que terminan cuando se apagan las luces. Otras siguen sonando en la memoria. <strong>Aquella fue, sin duda, una noche al ritmo de Bad Bunny.</strong></p>
+
+        <div class="tags">
+          <span>Etiquetas:</span>
+          <a href="#">Bad Bunny</a>
+          <a href="#">Conciertos</a>
+          <a href="#">Reguetón</a>
+          <a href="#">Música urbana</a>
+          <a href="#">Puerto Rico</a>
+          <a href="#">Debí Tirar Más Fotos</a>
+        </div>
+
+        <div class="author-box">
+          <span class="avatar big" aria-hidden="true">JL</span>
+          <div>
+            <strong>Justin Leoni</strong>
+            <p>Periodista y editor. Escribe sobre música, cultura popular y las historias que se cuentan después de que se apagan las luces.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <aside class="sidebar">
+      <div class="sidebar-in">
+        <section class="most-read">
+          <h3>Lo más leído</h3>
+          <ol>
+            <li><a href="#">Bad Bunny hace historia: <em>Debí Tirar Más Fotos</em> gana el Álbum del Año en los Grammy</a></li>
+            <li><a href="#">Así fue el show de medio tiempo del Super Bowl LX</a></li>
+            <li><a href="#">«No me quiero ir de aquí»: la residencia que batió récords en El Choli</a></li>
+            <li><a href="#">DeBÍ TiRAR MáS FOToS World Tour: las fechas que faltan este año</a></li>
+            <li><a href="#">El reguetón domina las listas de lo más escuchado del 2026</a></li>
+          </ol>
+        </section>
+
+        <section class="newsletter">
+          <span class="nl-kicker">Boletín</span>
+          <h3>El resumen del día, en tu correo</h3>
+          <p>Lo esencial de República Dominicana y el mundo, cada mañana.</p>
+          <form id="nlForm">
+            <input type="email" name="email" autocomplete="email" spellcheck="false" placeholder="Tu correo electrónico…" aria-label="Tu correo electrónico" required>
+            <button type="submit">Suscribirme</button>
+          </form>
+          <small id="nlMsg">Sin spam. Puedes darte de baja cuando quieras.</small>
+        </section>
+
+        <section class="follow">
+          <h3>Síguenos</h3>
+          <div class="socials">
+            <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H8v3h2v7h3v-7h3l1-3h-4v-2c0-.6.4-1 1-1z"/></svg></a>
+            <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+            <a href="#" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.7 3h3.1l-6.8 7.8L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.3-8.3L2 3h6.4l4.4 5.8L17.7 3z"/></svg></a>
+            <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12c0 1.6.1 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.3-1.6.4-3.2.4-4.8s-.1-3.2-.4-4.8zM10 15V9l5.2 3L10 15z"/></svg></a>
+          </div>
+        </section>
+
+      </div>
+    </aside>
+  </article>
+
+  <section class="related">
+    <h2>Contenido relacionado</h2>
+    <div class="related-grid">
+      <a class="card" href="#">
+        <img src="assets/img/choli-residencia.webp" alt="Escenario de la residencia de Bad Bunny en el Coliseo de Puerto Rico" width="1240" height="930">
+        <span class="card-tag">Música</span>
+        <h3>«No me quiero ir de aquí»: la residencia que convirtió El Choli en una casa</h3>
+        <span class="card-meta">Hace 1 año · 6 min de lectura</span>
+      </a>
+      <a class="card" href="#">
+        <img src="assets/img/multitud-3.jpg" alt="Público con las manos en alto frente a un escenario con luces naranjas" width="1600" height="1067">
+        <span class="card-tag">Grammy</span>
+        <h3>Álbum del Año en español: lo que significa el triunfo de Bad Bunny</h3>
+        <span class="card-meta">Feb. 2026 · 5 min de lectura</span>
+      </a>
+      <a class="card" href="#">
+        <img src="assets/img/hero-bad-bunny.jpg" alt="Bad Bunny en el escenario durante su gira" width="1600" height="900">
+        <span class="card-tag">Conciertos</span>
+        <h3>DeBÍ TiRAR MáS FOToS World Tour: todo lo que hay que saber</h3>
+        <span class="card-meta">Nov. 2025 · 4 min de lectura</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="comments">
+    <div class="comments-head">
+      <h2>Comentarios <span>(3)</span></h2>
+      <span class="comments-note">Los comentarios son responsabilidad de quienes los escriben.</span>
+    </div>
+    <form class="comment-form" id="commentForm">
+      <span class="avatar" aria-hidden="true">TÚ</span>
+      <textarea id="commentInput" name="comment" placeholder="Escribe tu comentario…" aria-label="Escribe tu comentario" rows="3" required></textarea>
+      <button type="submit" class="btn-green">Publicar</button>
+    </form>
+    <ul class="comment-list" id="commentList" aria-live="polite">
+      <li>
+        <span class="avatar" aria-hidden="true">RM</span>
+        <div>
+          <div class="comment-top"><strong>Rosa M.</strong><span>hace 2 horas</span></div>
+          <p>Fui con mi hija de 15 años y terminé cantando más que ella. La energía de esa gente no se explica, se vive.</p>
+          <button class="like">Me gusta · 24</button>
+        </div>
+      </li>
+      <li>
+        <span class="avatar" aria-hidden="true">JC</span>
+        <div>
+          <div class="comment-top"><strong>José C.</strong><span>hace 3 horas</span></div>
+          <p>La crónica le hace justicia a la noche. El apagón fue real, y el grito cuando volvió la luz también.</p>
+          <button class="like">Me gusta · 11</button>
+        </div>
+      </li>
+      <li>
+        <span class="avatar" aria-hidden="true">LN</span>
+        <div>
+          <div class="comment-top"><strong>Lucía N.</strong><span>hace 5 horas</span></div>
+          <p>Lo mejor: ver a tres generaciones cantando la misma canción sin mirarse raro. Eso no pasa siempre.</p>
+          <button class="like">Me gusta · 8</button>
+        </div>
+      </li>
+    </ul>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-brand">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 250" aria-label="Diario Libre" class="footer-logo">
+        <g fill="#007550"><path fill-rule="evenodd" d="M756 237.5v-38.7h-56.9V82.5h-46.5v155H756zM1139.2 201.4c-13.8 6.2-24.3 8.4-33.6 8.4s-19.8-2.8-21.3-20h62.2v-14c0-36.2-19-57.1-51.5-57.1s-51.5 20.9-51.5 57.1v6.2c0 36.2 19.6 57.1 54.7 57.1s31.9-2.6 50.2-10.8l-9.2-26.9Zm-44.1-58.2c7.8 0 10.8 6 11 30.4h-22c0-23.7 3-30.4 11-30.4ZM1038.6 163v-44.1c-14.7 1.7-26.7 13.1-41.1 43.9l-.9-43.7-43.9 5.2v113.3h43.9v-62.4c10.2-6.1 22.9-10.5 42-12.2ZM904.9 119.3c-12.9 0-21.3 7.8-30.4 20.3l-.9-64.4-43.9 5.2v153.8l43.9 5.2v-20.5c9.1 12.9 17 20.2 31.2 20.2 21.3 0 34-20.2 34-56.4v-6.9c0-36.2-11.5-56.5-33.9-56.5Zm-20.3 92.2c-6.9 0-11-8-11-32.1s4.1-32.5 11-32.5 11.2 8 11.2 32.5c0 24.1-4.3 32.1-11.2 32.1Z"/><path d="M768.6 120.8h43.9v116.7h-43.9z"/><circle cx="790.6" cy="95.8" r="22.3"/><path fill-rule="evenodd" d="M70.6 83.2H9.7v155.1h60.9c38.3 0 64.2-23.9 64.2-71.7V155c0-47.9-25.8-71.8-64.2-71.8Zm16 87.8c0 22.4-5.4 32.3-17.7 32.3H55.1V118h13.8c12.3 0 17.7 9.9 17.7 32.3V171Zm62.9-49.5v116.7h43.9V121.5h-43.9Zm159.1 92.6v-54.5c0-28.2-13.1-39.4-45-39.4s-34.2 5.2-52.6 14.7l11.2 25.2c15.9-8.2 26.1-10.8 33.8-10.8s12.3 4.3 12.3 11v8.8c-43.7 2.8-62.7 15.5-62.7 39.2s14 31 30.8 31 22.2-5.2 32.5-15.5c5.6 10.1 19.6 15.5 49.7 15.5v-14.7c-8.3-1.2-10-2.5-10-10.5Zm-40.3-2.1c-3.9 1.9-6.9 2.6-11.2 2.6-7.8 0-12.1-4.3-12.1-11.8s4.9-15.9 23.2-18.7V212h.1Zm104.9-48.5-.9-43.7-43.9 5.2v113.3h43.9v-62.4c10.1-6 22.8-10.3 42-12.1v-44.2c-14.6 1.7-26.7 13.1-41.1 43.9Zm52.1-42v116.7h43.9V121.5h-43.9Zm112.2-2.2c-34.7 0-54.7 20.9-54.7 57.1v6.9c0 36.2 20 57.1 54.7 57.1s54.7-20.9 54.7-57.1v-6.9c0-36.2-20.1-57.1-54.7-57.1Zm10.9 64.2c0 24.3-3 31-11 31s-11-6.7-11-31v-7.3c0-24.3 3-31 11-31s11 6.7 11 31v7.3Z"/><path d="M469.5 95.8c0 12.3-10 22.3-22.3 22.3s-22.3-10-22.3-22.3 10-22.3 22.3-22.3 22.3 9.9 22.3 22.3Z"/><circle cx="171.4" cy="95.8" r="22.3"/></g>
+      </svg>
+      <p class="footer-tag">Periodismo independiente desde 1997.</p>
+      <div class="footer-social">
+        <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H8v3h2v7h3v-7h3l1-3h-4v-2c0-.6.4-1 1-1z"/></svg></a>
+        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+        <a href="#" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.7 3h3.1l-6.8 7.8L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.3-8.3L2 3h6.4l4.4 5.8L17.7 3z"/></svg></a>
+        <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12c0 1.6.1 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.3-1.6.4-3.2.4-4.8s-.1-3.2-.4-4.8zM10 15V9l5.2 3L10 15z"/></svg></a>
+      </div>
+    </div>
+
+    <div class="footer-cols">
+      <div>
+        <h4>Secciones</h4>
+        <a href="#">Última Hora</a>
+        <a href="#">Actualidad</a>
+        <a href="#">Política</a>
+        <a href="#">Mundo</a>
+        <a href="#">Economía</a>
+      </div>
+      <div>
+        <h4>Revista</h4>
+        <a href="#">Música</a>
+        <a href="#">Cine</a>
+        <a href="#">Cultura</a>
+        <a href="#">Moda</a>
+        <a href="#">Buena Vida</a>
+      </div>
+      <div>
+        <h4>Servicios</h4>
+        <a href="#">Efemérides</a>
+        <a href="#">Cumpleaños</a>
+        <a href="#">Resultados deportivos</a>
+        <a href="#">Edición impresa</a>
+      </div>
+      <div>
+        <h4>Diario Libre</h4>
+        <a href="#">Quiénes somos</a>
+        <a href="#">Contacto</a>
+        <a href="#">Términos de uso</a>
+        <a href="#">Política de privacidad</a>
+        <a href="#">Mapa del sitio</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 Diario Libre. Todos los derechos reservados.</span>
+      <span class="footer-note">Página de demostración con fines editoriales.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": "Una noche al ritmo de Bad Bunny",
+  "description": "Crónica de una noche de concierto: el apagón, el coro de miles de personas y el repertorio que convirtió un estadio en una fiesta colectiva.",
+  "image": ["assets/img/hero-bad-bunny.jpg"],
+  "datePublished": "2026-12-10T09:12:00-04:00",
+  "author": {"@type": "Person", "name": "Justin Leoni"},
+  "publisher": {"@type": "Organization", "name": "Diario Libre"},
+  "articleSection": "Revista/Música",
+  "inLanguage": "es"
+}
+</script>
+
+<script src="app.js"></script>
+</body>
+</html>
